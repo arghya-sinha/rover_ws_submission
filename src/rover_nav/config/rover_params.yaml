@@ -1,0 +1,6 @@
+/rover_nav:
+ros__parameters:
+  speed_limit: 2.5
+  rover_id: 419
+  odom_hz: 1.0
+

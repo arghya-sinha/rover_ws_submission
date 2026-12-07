@@ -1,0 +1,44 @@
+rosbag2_bagfile_information:
+  version: 9
+  storage_identifier: mcap
+  duration:
+    nanoseconds: 79400464521
+  starting_time:
+    nanoseconds_since_epoch: 1796496293010962806
+  message_count: 795
+  topics_with_message_count:
+    - topic_metadata:
+        name: /cmd_vel
+        type: mars_msgs/msg/RoverOdometry
+        serialization_format: cdr
+        offered_qos_profiles:
+          - history: unknown
+            depth: 0
+            reliability: reliable
+            durability: volatile
+            deadline:
+              sec: 9223372036
+              nsec: 854775807
+            lifespan:
+              sec: 9223372036
+              nsec: 854775807
+            liveliness: automatic
+            liveliness_lease_duration:
+              sec: 9223372036
+              nsec: 854775807
+            avoid_ros_namespace_conventions: false
+        type_description_hash: RIHS01_4c943f0820786d73631cc0754c5aa9d84917488274746d71b8e692ae640bcc61
+      message_count: 795
+  compression_format: ""
+  compression_mode: ""
+  relative_file_paths:
+    - first_record_0.mcap
+  files:
+    - path: first_record_0.mcap
+      starting_time:
+        nanoseconds_since_epoch: 1796496293010962806
+      duration:
+        nanoseconds: 79400464521
+      message_count: 795
+  custom_data: ~
+  ros_distro: jazzy
